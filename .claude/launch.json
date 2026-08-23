@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "genial-client",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "/Users/felipe/Documents/GENIAL/client"],
+      "port": 5175
+    },
+    {
+      "name": "genial-server",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "start", "--prefix", "/Users/felipe/Documents/GENIAL/server"],
+      "port": 4100
+    }
+  ]
+}

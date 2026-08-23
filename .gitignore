@@ -1,0 +1,19 @@
+node_modules/
+dist/
+
+# Variables de entorno (NUNCA subir)
+.env
+*.env
+!.env.example
+!.env.production.example
+
+# Subidas de usuarios (se generan en el servidor)
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/public/uploads/*
+!backend/public/uploads/.gitkeep
+
+# Varios
+*.log
+.DS_Store
+.vite/

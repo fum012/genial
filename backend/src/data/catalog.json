@@ -1,0 +1,1127 @@
+[
+ {
+  "path": "%22Hockey%20Patines%22",
+  "segments": [
+   "\"Hockey Patines\""
+  ],
+  "name": "\"Hockey Patines\"",
+  "products": []
+ },
+ {
+  "path": "%22Hockey%20Patines%22/%22Sticks%20Jugador%22",
+  "segments": [
+   "\"Hockey Patines\"",
+   "\"Sticks Jugador\""
+  ],
+  "name": "\"Sticks Jugador\"",
+  "products": []
+ },
+ {
+  "path": "%22Hockey%20Patines%22/%22Sticks%20Jugador%22/Clyton",
+  "segments": [
+   "\"Hockey Patines\"",
+   "\"Sticks Jugador\"",
+   "Clyton"
+  ],
+  "name": "Clyton",
+  "products": [
+   {
+    "name": "Stick CLYTON Shoot",
+    "code": "1STKCLYSHOOT",
+    "image": "/img/1STKCLYSHOOT.jpg"
+   },
+   {
+    "name": "Stick CLYTON Winner",
+    "code": "1STKCLYWINNER",
+    "image": "/img/1STKCLYWINNER.jpg"
+   },
+   {
+    "name": "Stick CLYTON Spartan",
+    "code": "1STKCLYSPARTAN",
+    "image": "/img/1STKCLYSPARTAN.jpg"
+   },
+   {
+    "name": "Stick CLYTON Strong",
+    "code": "1STKCLYSTRONG",
+    "image": "/img/1STKCLYSTRONG.jpg"
+   },
+   {
+    "name": "Stick CLYTON Strike",
+    "code": "1STKCLYSTRIKE",
+    "image": "/img/1STKCLYSTRIKE.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/%22Sticks%20Jugador%22/Genial",
+  "segments": [
+   "\"Hockey Patines\"",
+   "\"Sticks Jugador\"",
+   "Genial"
+  ],
+  "name": "Genial",
+  "products": [
+   {
+    "name": "Stick GENIAL ENERGY - 80",
+    "code": "1stkgenenergy80",
+    "image": "/img/1stkgenenergy80.png"
+   },
+   {
+    "name": "Stick GENIAL ENERGY - 100",
+    "code": "1stkgenenergy100",
+    "image": "/img/1stkgenenergy100.png"
+   },
+   {
+    "name": "Stick GENIAL White",
+    "code": "1STKGENWHITE",
+    "image": "/img/1STKGENWHITE.jpg"
+   },
+   {
+    "name": "Stick GENIAL Black",
+    "code": "1STKGENBLACK",
+    "image": "/img/1STKGENBLACK.jpg"
+   },
+   {
+    "name": "Stick GENIAL Ilusion",
+    "code": "1STKGENILUSION",
+    "image": "/img/1STKGENILUSION.jpg"
+   },
+   {
+    "name": "Stick GENIAL Instinct",
+    "code": "1STKGENINSTINCT",
+    "image": "/img/1STKGENINSTINCT.jpg"
+   },
+   {
+    "name": "Stick GENIAL Resilience",
+    "code": "1STKGENRESILIENCE",
+    "image": "/img/1STKGENRESILIENCE.jpg"
+   },
+   {
+    "name": "Stick GENIAL Sniper",
+    "code": "1STKGENSNIPER",
+    "image": "/img/1STKGENSNIPER.jpg"
+   },
+   {
+    "name": "Stick GENIAL Arrow",
+    "code": "1STKGENARROW",
+    "image": "/img/1STKGENARROW.jpg"
+   },
+   {
+    "name": "Stick GENIAL Joan Petit",
+    "code": "1STKGENJOANPETITSILVER",
+    "image": "/img/1STKGENJOANPETITSILVER.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/%22Sticks%20Jugador%22/Portero",
+  "segments": [
+   "\"Hockey Patines\"",
+   "\"Sticks Jugador\"",
+   "Portero"
+  ],
+  "name": "Portero",
+  "products": [
+   {
+    "name": "Stick Portero GENIAL Expert",
+    "code": "1STKGENEXPERT",
+    "image": "/img/1STKGENEXPERT.jpg"
+   },
+   {
+    "name": "Stick Portero GENIAL Twin",
+    "code": "1STKGENTWIN",
+    "image": "/img/1STKGENTWIN.jpg"
+   },
+   {
+    "name": "Stick Portero GENIAL Expert Pro",
+    "code": "1STKGENEXPERTPRO",
+    "image": "/img/1STKGENEXPERTPRO.jpg"
+   },
+   {
+    "name": "Stick Portero GENIAL Black Panther",
+    "code": "1STKGENBLACKPANTHER",
+    "image": "/img/1STKGENBLACKPANTHER.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Accesorios",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Accesorios"
+  ],
+  "name": "Accesorios",
+  "products": [
+   {
+    "name": "Cordones Hockey",
+    "code": "1CorGen300",
+    "image": "/img/1CorGen300.png"
+   },
+   {
+    "name": "Medias Hockey GENIAL PRO",
+    "code": "1medgenpro",
+    "image": "/img/1medgenpro.jpg"
+   },
+   {
+    "name": "Medias Hockey GENIAL ENTRENAMIENTO",
+    "code": "1MEDGENENT",
+    "image": "/img/1MEDGENENT.jpg"
+   },
+   {
+    "name": "Medias Hockey GENIAL TUBULARES",
+    "code": "1medgentub",
+    "image": "/img/1medgentub.jpg"
+   },
+   {
+    "name": "Peto Entrenamiento Genial",
+    "code": "%22Peto%20Entrenamiento%20Genial%22",
+    "image": "/img/22Peto20Entrenamiento20Genial22.jpg"
+   },
+   {
+    "name": "Protector Pélvico CCM",
+    "code": "%22Protector%20P%C3%A9lvico%20CCM%22",
+    "image": "/img/22Protector20PC3A9lvico20CCM22.jpg"
+   },
+   {
+    "name": "Slip/Boxer Genial",
+    "code": "%22Slip/Boxer%20Genial%22",
+    "image": "/img/22SlipBoxer20Genial22.jpg"
+   },
+   {
+    "name": "Top Deportivo",
+    "code": "1sujetadorfem",
+    "image": "/img/1sujetadorfem.jpg"
+   },
+   {
+    "name": "Protectores plástico para pechos",
+    "code": "1propecho",
+    "image": "/img/1propecho.jpg"
+   },
+   {
+    "name": "Bobina Cordones Genial",
+    "code": "%22Bobina%20Cordones%20Genial%22",
+    "image": "/img/22Bobina20Cordones20Genial22.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Bolsas",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Bolsas"
+  ],
+  "name": "Bolsas",
+  "products": []
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Bolsas/%22Bolsas%20Jugador%22",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Bolsas",
+   "\"Bolsas Jugador\""
+  ],
+  "name": "\"Bolsas Jugador\"",
+  "products": [
+   {
+    "name": "Bolsa trolley con ruedas GENIAL Prodigy",
+    "code": "1BOLGENPRODIGY",
+    "image": "/img/1BOLGENPRODIGY.jpg"
+   },
+   {
+    "name": "Bolsa trolley con ruedas GENIAL Supra",
+    "code": "1BOLGENSUPRA",
+    "image": "/img/1BOLGENSUPRA.jpg"
+   },
+   {
+    "name": "Bolsa trolley con ruedas GENIAL Combo",
+    "code": "1BOLGENCOMBO",
+    "image": "/img/1BOLGENCOMBO.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Bolsas/BOLSAS_PORTERO",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Bolsas",
+   "BOLSAS PORTERO"
+  ],
+  "name": "BOLSAS PORTERO",
+  "products": [
+   {
+    "name": "Bolsa trolley con ruedas para porter@ GENIAL Top",
+    "code": "1bolporgentop",
+    "image": "/img/1bolporgentop.jpg"
+   },
+   {
+    "name": "Bolsa trolley con ruedas para porter@ GENIAL Evo",
+    "code": "1bolporgenevo",
+    "image": "/img/1bolporgenevo.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Bolsas/MOCHILAS_JUGADOR",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Bolsas",
+   "MOCHILAS JUGADOR"
+  ],
+  "name": "MOCHILAS JUGADOR",
+  "products": [
+   {
+    "name": "Mochila GENIAL Twin",
+    "code": "1MOCHGENTWIN",
+    "image": "/img/1MOCHGENTWIN.jpg"
+   },
+   {
+    "name": "Mochila GENIAL Top",
+    "code": "1mochgentop",
+    "image": "/img/1mochgentop.jpg"
+   },
+   {
+    "name": "Mochila GENIAL Team",
+    "code": "1MOCHGENTEAM",
+    "image": "/img/1MOCHGENTEAM.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Botas",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Botas"
+  ],
+  "name": "Botas",
+  "products": [
+   {
+    "name": "Cordones Hockey",
+    "code": "1CorGen300",
+    "image": "/img/1CorGen300.png"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Botas/%22Configurador%20de%20Botas%22",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Botas",
+   "\"Configurador de Botas\""
+  ],
+  "name": "\"Configurador de Botas\"",
+  "products": []
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Botas/Botas_GENIAL_Master",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Botas",
+   "Botas GENIAL Master"
+  ],
+  "name": "Botas GENIAL Master",
+  "products": []
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Botas/Botas_GENIAL_Max",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Botas",
+   "Botas GENIAL Max"
+  ],
+  "name": "Botas GENIAL Max",
+  "products": [
+   {
+    "name": "Botas GENIAL Max",
+    "code": "1BOTGENMAX",
+    "image": "/img/1BOTGENMAX.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Botas/Botas_GENIAL_Sprint",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Botas",
+   "Botas GENIAL Sprint"
+  ],
+  "name": "Botas GENIAL Sprint",
+  "products": [
+   {
+    "name": "Botas GENIAL Sprint",
+    "code": "1BOTGENSPRINT",
+    "image": "/img/1BOTGENSPRINT.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Botas/Botas_GENIAL_Supra",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Botas",
+   "Botas GENIAL Supra"
+  ],
+  "name": "Botas GENIAL Supra",
+  "products": [
+   {
+    "name": "Botas GENIAL Supra",
+    "code": "1BOTGENSUPRA",
+    "image": "/img/1BOTGENSUPRA.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Botas/Botas_GENIAL_Top",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Botas",
+   "Botas GENIAL Top"
+  ],
+  "name": "Botas GENIAL Top",
+  "products": [
+   {
+    "name": "Botas GENIAL Top",
+    "code": "1BOTGENTOP",
+    "image": "/img/1BOTGENTOP.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Botas/Botas_GENIAL_Ultra",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Botas",
+   "Botas GENIAL Ultra"
+  ],
+  "name": "Botas GENIAL Ultra",
+  "products": [
+   {
+    "name": "Botas GENIAL ULTRA",
+    "code": "1GENBOTULTRA",
+    "image": "/img/1GENBOTULTRA.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Botas/Botas_GENIAL_Velvet",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Botas",
+   "Botas GENIAL Velvet"
+  ],
+  "name": "Botas GENIAL Velvet",
+  "products": [
+   {
+    "name": "Botas GENIAL Velvet",
+    "code": "1GENBOTVELVET",
+    "image": "/img/1GENBOTVELVET.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Cascos",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Cascos"
+  ],
+  "name": "Cascos",
+  "products": [
+   {
+    "name": "Casco CCM HT210 Super Tacks",
+    "code": "1CASCOCCMHT210",
+    "image": "/img/1CASCOCCMHT210.jpg"
+   },
+   {
+    "name": "Casco CCM HT70",
+    "code": "1CASCOCCMHT70",
+    "image": "/img/1CASCOCCMHT70.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Conjuntos_Hockey_Patines",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Conjuntos Hockey Patines"
+  ],
+  "name": "Conjuntos Hockey Patines",
+  "products": [
+   {
+    "name": "Patin Completo GENIAL MAX",
+    "code": "1conjuntomax",
+    "image": "/img/1conjuntomax.png"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Patines",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Patines"
+  ],
+  "name": "Patines",
+  "products": [
+   {
+    "name": "Base Patín GENIAL Fusion",
+    "code": "1PATGENFUSION",
+    "image": "/img/1PATGENFUSION.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Jugador",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Jugador"
+  ],
+  "name": "Protecciones Jugador",
+  "products": []
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Jugador/Accesorios",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Jugador",
+   "Accesorios"
+  ],
+  "name": "Accesorios",
+  "products": [
+   {
+    "name": "Medias Hockey GENIAL PRO",
+    "code": "1medgenpro",
+    "image": "/img/1medgenpro.jpg"
+   },
+   {
+    "name": "Pelota Genial Profesional",
+    "code": "%22Pelota%20Genial%20Profesional%22",
+    "image": "/img/22Pelota20Genial20Profesional22.jpg"
+   },
+   {
+    "name": "Medias Hockey GENIAL ENTRENAMIENTO",
+    "code": "1MEDGENENT",
+    "image": "/img/1MEDGENENT.jpg"
+   },
+   {
+    "name": "Medias Hockey GENIAL TUBULARES",
+    "code": "1medgentub",
+    "image": "/img/1medgentub.jpg"
+   },
+   {
+    "name": "Tape Colores",
+    "code": "%22Tape%20Colores%22",
+    "image": "/img/22Tape20Colores22.jpg"
+   },
+   {
+    "name": "Slip/Boxer Genial",
+    "code": "%22Slip/Boxer%20Genial%22",
+    "image": "/img/22SlipBoxer20Genial22.jpg"
+   },
+   {
+    "name": "Top Deportivo",
+    "code": "1sujetadorfem",
+    "image": "/img/1sujetadorfem.jpg"
+   },
+   {
+    "name": "Protectores plástico para pechos",
+    "code": "1propecho",
+    "image": "/img/1propecho.jpg"
+   },
+   {
+    "name": "Protector Pélvico CCM",
+    "code": "%22Protector%20P%C3%A9lvico%20CCM%22",
+    "image": "/img/22Protector20PC3A9lvico20CCM22.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Jugador/Espinilleras",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Jugador",
+   "Espinilleras"
+  ],
+  "name": "Espinilleras",
+  "products": [
+   {
+    "name": "Espinilleras Genial Carbon",
+    "code": "%22Espinilleras%20Genial%20Carbon%22",
+    "image": "/img/22Espinilleras20Genial20Carbon22.jpg"
+   },
+   {
+    "name": "Espinileras Genial MESH",
+    "code": "%22Espinilleras%20Genial%20MESH%22",
+    "image": "/img/22Espinilleras20Genial20MESH22.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Jugador/Guantes",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Jugador",
+   "Guantes"
+  ],
+  "name": "Guantes",
+  "products": [
+   {
+    "name": "Guantes GENIAL REV",
+    "code": "1guagenrev",
+    "image": "/img/1guagenrev.png"
+   },
+   {
+    "name": "Guantes GENIAL PRODIGY",
+    "code": "1GUAGENPRO",
+    "image": "/img/1GUAGENPRO.png"
+   },
+   {
+    "name": "Guantes GENIAL MESH",
+    "code": "1GUAGENMESH",
+    "image": "/img/1GUAGENMESH.jpg"
+   },
+   {
+    "name": "GUANTES MINI",
+    "code": "%22GUANTES%20MINI%22",
+    "image": "/img/22GUANTES20MINI22.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Jugador/Packs_Iniciacion",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Jugador",
+   "Packs Iniciacion"
+  ],
+  "name": "Packs Iniciacion",
+  "products": []
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Jugador/Packs_Iniciacion/Pack_2P_MAX",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Jugador",
+   "Packs Iniciacion",
+   "Pack 2P MAX"
+  ],
+  "name": "Pack 2P MAX",
+  "products": [
+   {
+    "name": "Pack 2 Piezas MAX",
+    "code": "1pack2pmax/SubProducts/1pack2pmax-0001",
+    "image": "/img/1pack2pmaxSubProducts1pack2pmax-0001.jpg"
+   },
+   {
+    "name": "Pack 2 Piezas MAX",
+    "code": "1pack2pmax/SubProducts/1pack2pmax-0002",
+    "image": "/img/1pack2pmaxSubProducts1pack2pmax-0002.jpg"
+   },
+   {
+    "name": "Pack 2 Piezas MAX",
+    "code": "1pack2pmax/SubProducts/1pack2pmax-0007",
+    "image": "/img/1pack2pmaxSubProducts1pack2pmax-0007.jpg"
+   },
+   {
+    "name": "Pack 2 Piezas MAX",
+    "code": "1pack2pmax/SubProducts/1pack2pmax-0006",
+    "image": "/img/1pack2pmaxSubProducts1pack2pmax-0006.jpg"
+   },
+   {
+    "name": "Pack 2 Piezas MAX",
+    "code": "1pack2pmax/SubProducts/1pack2pmax-0004",
+    "image": "/img/1pack2pmaxSubProducts1pack2pmax-0004.jpg"
+   },
+   {
+    "name": "Pack 2 Piezas MAX",
+    "code": "1pack2pmax/SubProducts/1pack2pmax-0012",
+    "image": "/img/1pack2pmaxSubProducts1pack2pmax-0012.jpg"
+   },
+   {
+    "name": "Pack 2 Piezas MAX",
+    "code": "1pack2pmax/SubProducts/1pack2pmax-0010",
+    "image": "/img/1pack2pmaxSubProducts1pack2pmax-0010.jpg"
+   },
+   {
+    "name": "Pack 2 Piezas MAX",
+    "code": "1pack2pmax/SubProducts/1pack2pmax-0008",
+    "image": "/img/1pack2pmaxSubProducts1pack2pmax-0008.jpg"
+   },
+   {
+    "name": "Pack 2 Piezas MAX",
+    "code": "1pack2pmax/SubProducts/1pack2pmax-0009",
+    "image": "/img/1pack2pmaxSubProducts1pack2pmax-0009.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Jugador/Packs_Iniciacion/Pack_3_Piezas_MAX",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Jugador",
+   "Packs Iniciacion",
+   "Pack 3 Piezas MAX"
+  ],
+  "name": "Pack 3 Piezas MAX",
+  "products": [
+   {
+    "name": "Pack 3 Piezas MAX",
+    "code": "1PACK3PMAX/SubProducts/1PACK3PMAX-0001",
+    "image": "/img/1PACK3PMAXSubProducts1PACK3PMAX-0001.jpg"
+   },
+   {
+    "name": "Pack 3 Piezas MAX",
+    "code": "1PACK3PMAX/SubProducts/1PACK3PMAX-0002",
+    "image": "/img/1PACK3PMAXSubProducts1PACK3PMAX-0002.jpg"
+   },
+   {
+    "name": "Pack 3 Piezas MAX",
+    "code": "1PACK3PMAX/SubProducts/1PACK3PMAX-0007",
+    "image": "/img/1PACK3PMAXSubProducts1PACK3PMAX-0007.jpg"
+   },
+   {
+    "name": "Pack 3 Piezas MAX",
+    "code": "1PACK3PMAX/SubProducts/1PACK3PMAX-0008",
+    "image": "/img/1PACK3PMAXSubProducts1PACK3PMAX-0008.jpg"
+   },
+   {
+    "name": "Pack 3 Piezas MAX",
+    "code": "1PACK3PMAX/SubProducts/1PACK3PMAX-0009",
+    "image": "/img/1PACK3PMAXSubProducts1PACK3PMAX-0009.jpg"
+   },
+   {
+    "name": "Pack 3 Piezas MAX",
+    "code": "1PACK3PMAX/SubProducts/1PACK3PMAX-0011",
+    "image": "/img/1PACK3PMAXSubProducts1PACK3PMAX-0011.jpg"
+   },
+   {
+    "name": "Pack 3 Piezas MAX",
+    "code": "1PACK3PMAX/SubProducts/1PACK3PMAX-0010",
+    "image": "/img/1PACK3PMAXSubProducts1PACK3PMAX-0010.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Jugador/Protectores_Bucales",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Jugador",
+   "Protectores Bucales"
+  ],
+  "name": "Protectores Bucales",
+  "products": [
+   {
+    "name": "Protector Bucal SIGNATURE Type 1",
+    "code": "1PROTBUCALSIGTYPE1",
+    "image": "/img/1PROTBUCALSIGTYPE1.jpg"
+   },
+   {
+    "name": "Protector Bucal SIGNATURE Type 2",
+    "code": "1PROTBUCALSIGTYPE2",
+    "image": "/img/1PROTBUCALSIGTYPE2.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Jugador/Rodilleras",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Jugador",
+   "Rodilleras"
+  ],
+  "name": "Rodilleras",
+  "products": [
+   {
+    "name": "Rodilleras GENIAL Supra Articulada - Negra",
+    "code": "1rodgensupn",
+    "image": "/img/1rodgensupn.jpg"
+   },
+   {
+    "name": "Rodilleras GENIAL Supra Articulada - Blanco",
+    "code": "1rodgensupb",
+    "image": "/img/1rodgensupb.jpg"
+   },
+   {
+    "name": "Rodilleras GENIAL Supra Articulada - Azul",
+    "code": "1rodgensupa",
+    "image": "/img/1rodgensupa.jpg"
+   },
+   {
+    "name": "Rodilleras GENIAL Supra Articulada - Rojo",
+    "code": "1rodgensupr",
+    "image": "/img/1rodgensupr.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Portero",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Portero"
+  ],
+  "name": "Protecciones Portero",
+  "products": []
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Portero/%22Guardas%20Porter%40%22",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Portero",
+   "\"Guardas Porter@\""
+  ],
+  "name": "\"Guardas Porter@\"",
+  "products": [
+   {
+    "name": "Guardas Porter@ GENIAL Force by TOOR",
+    "code": "1GUARGENFORCE",
+    "image": "/img/1GUARGENFORCE.png"
+   },
+   {
+    "name": "Guardas Porter@ GENIAL Energy",
+    "code": "1GUARPORGENENERGY",
+    "image": "/img/1GUARPORGENENERGY.jpg"
+   },
+   {
+    "name": "Guardas Porter@ GENIAL Prodigy",
+    "code": "1GUARPORGENPRODIGY",
+    "image": "/img/1GUARPORGENPRODIGY.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Portero/Accesorios",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Portero",
+   "Accesorios"
+  ],
+  "name": "Accesorios",
+  "products": [
+   {
+    "name": "Muslera Genial",
+    "code": "%22Muslera%20Genial%22",
+    "image": "/img/22Muslera20Genial22.jpg"
+   },
+   {
+    "name": "Guantilla Genial",
+    "code": "%22Guantilla%20Genial%22",
+    "image": "/img/22Guantilla20Genial22.jpg"
+   },
+   {
+    "name": "Collarín con Peto Genial",
+    "code": "%22Collar%C3%ADn%20con%20Peto%20Genial%22",
+    "image": "/img/22CollarC3ADn20con20Peto20Genial22.jpg"
+   },
+   {
+    "name": "Collarín Simple Genial",
+    "code": "%22Collar%C3%ADn%20Simple%20Genial%22",
+    "image": "/img/22CollarC3ADn20Simple20Genial22.jpg"
+   },
+   {
+    "name": "Protector Antebrazo Genial",
+    "code": "%22Protector%20Antebrazo%20Genial%22",
+    "image": "/img/22Protector20Antebrazo20Genial22.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Portero/Coderas",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Portero",
+   "Coderas"
+  ],
+  "name": "Coderas",
+  "products": [
+   {
+    "name": "Coderas GENIAL Prodigy",
+    "code": "1CODGENPRODIGY",
+    "image": "/img/1CODGENPRODIGY.jpg"
+   },
+   {
+    "name": "Coderas CCM Jetspeed FT4",
+    "code": "1CODCCMFT4",
+    "image": "/img/1CODCCMFT4.jpg"
+   },
+   {
+    "name": "Coderas CCM Jetspeed FT485",
+    "code": "1CODCCMFT485",
+    "image": "/img/1CODCCMFT485.jpeg"
+   },
+   {
+    "name": "Coderas CCM Jetspeed FT475",
+    "code": "1CODCCMFT475",
+    "image": "/img/1CODCCMFT475.jpeg"
+   },
+   {
+    "name": "Coderas CCM Next 23",
+    "code": "1CODCCMNEXT23",
+    "image": "/img/1CODCCMNEXT23.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Portero/Guantes_Porter",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Portero",
+   "Guantes Porter"
+  ],
+  "name": "Guantes Porter",
+  "products": [
+   {
+    "name": "Guantes Porter@ GENIAL Force by TOOR",
+    "code": "1GUAPORGENFORCE",
+    "image": "/img/1GUAPORGENFORCE.png"
+   },
+   {
+    "name": "Guantes Porter@ GENIAL Energy",
+    "code": "1GUAPORGENENERGY",
+    "image": "/img/1GUAPORGENENERGY.png"
+   },
+   {
+    "name": "Guantes Porter@ GENIAL Prodigy",
+    "code": "1GUAPORGENPRODIGY",
+    "image": "/img/1GUAPORGENPRODIGY.png"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Portero/Mascaras",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Portero",
+   "Mascaras"
+  ],
+  "name": "Mascaras",
+  "products": [
+   {
+    "name": "Máscara Portero CCM 1.9",
+    "code": "2CCMGF19",
+    "image": "/img/2CCMGF19.jpg"
+   },
+   {
+    "name": "Máscara Portero CCM 1.5",
+    "code": "2CCMGF15",
+    "image": "/img/2CCMGF15.jpg"
+   },
+   {
+    "name": "Máscara Portero CCM GF7000",
+    "code": "%22M%C3%A1scara%20Portero%20CCM%22",
+    "image": "/img/22MC3A1scara20Portero20CCM22.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Portero/Pantalones",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Portero",
+   "Pantalones"
+  ],
+  "name": "Pantalones",
+  "products": [
+   {
+    "name": "Pantalón Portero GENIAL Top",
+    "code": "1PANTPORGENTOP",
+    "image": "/img/1PANTPORGENTOP.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Protecciones_Portero/Petos",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Protecciones Portero",
+   "Petos"
+  ],
+  "name": "Petos",
+  "products": [
+   {
+    "name": "Peto Portero GENIAL Prodigy",
+    "code": "1PETPORGENPRODIGYMEN",
+    "image": "/img/1PETPORGENPRODIGYMEN.jpg"
+   },
+   {
+    "name": "Peto Portera GENIAL Prodigy",
+    "code": "1PETPORGENPRODIGYWOMEN",
+    "image": "/img/1PETPORGENPRODIGYWOMEN.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Ruedas_y_Cojinetes",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Ruedas y Cojinetes"
+  ],
+  "name": "Ruedas y Cojinetes",
+  "products": []
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Ruedas_y_Cojinetes/Cojinetes__Rodamientos",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Ruedas y Cojinetes",
+   "Cojinetes / Rodamientos"
+  ],
+  "name": "Cojinetes / Rodamientos",
+  "products": [
+   {
+    "name": "Cojinetes GENIAL 627-2RS Abec 7",
+    "code": "1RODGENRSABEC7",
+    "image": "/img/1RODGENRSABEC7.jpg"
+   },
+   {
+    "name": "Cojinetes GENIAL 627-2RS Abec 9",
+    "code": "1RODGENRSABEC9",
+    "image": "/img/1RODGENRSABEC9.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Ruedas_y_Cojinetes/Ruedas_GENIAL_Fast",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Ruedas y Cojinetes",
+   "Ruedas GENIAL Fast"
+  ],
+  "name": "Ruedas GENIAL Fast",
+  "products": []
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Ruedas_y_Cojinetes/Ruedas_GENIAL_Goalie",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Ruedas y Cojinetes",
+   "Ruedas GENIAL Goalie"
+  ],
+  "name": "Ruedas GENIAL Goalie",
+  "products": []
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Ruedas_y_Cojinetes/Ruedas_GENIAL_Supra",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Ruedas y Cojinetes",
+   "Ruedas GENIAL Supra"
+  ],
+  "name": "Ruedas GENIAL Supra",
+  "products": [
+   {
+    "name": "Ruedas GENIAL Supra",
+    "code": "1RUEGENSUP92BLANCO",
+    "image": "/img/1RUEGENSUP92BLANCO.jpg"
+   },
+   {
+    "name": "Ruedas GENIAL Supra",
+    "code": "1RUEGENSUP92NARANJA",
+    "image": "/img/1RUEGENSUP92NARANJA.jpg"
+   },
+   {
+    "name": "Ruedas GENIAL Supra",
+    "code": "1RUEGENSUP93AMARILLOFLUOR",
+    "image": "/img/1RUEGENSUP93AMARILLOFLUOR.jpg"
+   },
+   {
+    "name": "Ruedas GENIAL Supra",
+    "code": "1RUEGENSUP94ROSAFLUOR",
+    "image": "/img/1RUEGENSUP94ROSAFLUOR.jpg"
+   }
+  ]
+ },
+ {
+  "path": "%22Hockey%20Patines%22/Ruedas_y_Cojinetes/Ruedas_GENIAL_Top",
+  "segments": [
+   "\"Hockey Patines\"",
+   "Ruedas y Cojinetes",
+   "Ruedas GENIAL Top"
+  ],
+  "name": "Ruedas GENIAL Top",
+  "products": [
+   {
+    "name": "Ruedas GENIAL Top",
+    "code": "1RUEGENTOPBLACK",
+    "image": "/img/1RUEGENTOPBLACK.jpg"
+   },
+   {
+    "name": "Ruedas GENIAL Top 92A",
+    "code": "1RUEGENTOP92NEGRA",
+    "image": "/img/1RUEGENTOP92NEGRA.jpg"
+   },
+   {
+    "name": "Ruedas GENIAL Top 92A",
+    "code": "1RUEGENTOP92AVERDE",
+    "image": "/img/1RUEGENTOP92AVERDE.jpg"
+   }
+  ]
+ },
+ {
+  "path": "Patinaje_Artistico",
+  "segments": [
+   "Patinaje Artistico"
+  ],
+  "name": "Patinaje Artistico",
+  "products": []
+ },
+ {
+  "path": "Patinaje_Artistico/Bolsas",
+  "segments": [
+   "Patinaje Artistico",
+   "Bolsas"
+  ],
+  "name": "Bolsas",
+  "products": [
+   {
+    "name": "Bolsa GENIAL Portapatines",
+    "code": "%22Bolsa%20GENIAL%20Portapatines%22",
+    "image": "/img/22Bolsa20GENIAL20Portapatines22.jpg"
+   }
+  ]
+ },
+ {
+  "path": "Patinaje_Artistico/Conjuntos",
+  "segments": [
+   "Patinaje Artistico",
+   "Conjuntos"
+  ],
+  "name": "Conjuntos",
+  "products": []
+ },
+ {
+  "path": "Patinaje_Artistico/Ruedas",
+  "segments": [
+   "Patinaje Artistico",
+   "Ruedas"
+  ],
+  "name": "Ruedas",
+  "products": []
+ },
+ {
+  "path": "Patinaje_Artistico/Ruedas/BOIANI_LIGHT_GLITTER_57_mm",
+  "segments": [
+   "Patinaje Artistico",
+   "Ruedas",
+   "BOIANI LIGHT GLITTER 57 mm"
+  ],
+  "name": "BOIANI LIGHT GLITTER 57 mm",
+  "products": []
+ },
+ {
+  "path": "Patinaje_Artistico/Ruedas/BOIANI_STAR_57_mm",
+  "segments": [
+   "Patinaje Artistico",
+   "Ruedas",
+   "BOIANI STAR 57 mm"
+  ],
+  "name": "BOIANI STAR 57 mm",
+  "products": []
+ },
+ {
+  "path": "Patinaje_Artistico/Ruedas/KOMPLEX_FELIX_57_mm",
+  "segments": [
+   "Patinaje Artistico",
+   "Ruedas",
+   "KOMPLEX FELIX 57 mm"
+  ],
+  "name": "KOMPLEX FELIX 57 mm",
+  "products": []
+ }
+]
